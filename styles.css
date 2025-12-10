@@ -1,0 +1,98 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* main container */
+.container{
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: rgb(230, 230, 220);
+    box-shadow: 0px 0px 10px rgb(0,0,0);
+
+}
+h1{
+    text-align: center;
+    padding: 35px 15px;
+    color: darkgreen;
+}
+
+fieldset{
+    border: none;
+}
+
+label{
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 6px 0;
+    display: block;
+}
+
+/* input and select */
+label + input, select{
+    width: 95%;
+    padding: 8px;
+    margin: 3px 0 12px 0;
+    border: 1.5px solid darkgreen;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+/* focus effect */
+input:focus,
+textarea:focus{
+    border-color: green;
+    outline: none;
+}
+
+/* radio button group*/
+.radio-group{
+    width: 95%;
+    border: 1.5px solid darkgreen;
+    padding: 10px;
+    margin:  15px 0px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.radio-group label{
+    font-weight: normal;
+}
+
+
+#message {
+ width: 95%;
+ height: 75px;
+ padding: 8px;
+ border: 1.5px solid darkgreen;
+ border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  width: 40%;
+  margin-left: 30%;
+  margin-top: 10px;
+  background: green;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover{
+    background-color: darkgreen;
+}
+
+#successMessage {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 1.2rem;
+    color: green;
+    font-weight: bold;
+}
